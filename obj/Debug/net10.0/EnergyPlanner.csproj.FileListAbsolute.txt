@@ -1,0 +1,15 @@
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\obj\Debug\net10.0\EnergyPlanner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\obj\Debug\net10.0\EnergyPlanner.AssemblyInfoInputs.cache
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\obj\Debug\net10.0\EnergyPlanner.AssemblyInfo.cs
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\obj\Debug\net10.0\EnergyPlanner.csproj.CoreCompileInputs.cache
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\obj\Debug\net10.0\EnergyPlanner.sourcelink.json
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\bin\Debug\net10.0\EnergyPlanner.exe
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\bin\Debug\net10.0\EnergyPlanner.deps.json
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\bin\Debug\net10.0\EnergyPlanner.runtimeconfig.json
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\bin\Debug\net10.0\EnergyPlanner.dll
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\bin\Debug\net10.0\EnergyPlanner.pdb
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\obj\Debug\net10.0\EnergyPlanner.dll
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\obj\Debug\net10.0\refint\EnergyPlanner.dll
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\obj\Debug\net10.0\EnergyPlanner.pdb
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\obj\Debug\net10.0\EnergyPlanner.genruntimeconfig.cache
+C:\Users\deser\OneDrive\Documents\Coding\EnergyPlanner\obj\Debug\net10.0\ref\EnergyPlanner.dll
